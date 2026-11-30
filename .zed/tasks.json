@@ -1,0 +1,32 @@
+// These tags override the Java extension tasks, which use /bin/sh and do not run on Windows.
+[
+  {
+    "label": "Spring Boot: run",
+    "command": ".\\mvnw.cmd spring-boot:run",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "tags": ["java-main"]
+  },
+  {
+    "label": "Tests: all",
+    "command": ".\\mvnw.cmd test",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "reveal": "always"
+  },
+  {
+    "label": "Tests: class $ZED_CUSTOM_java_class_name",
+    "command": ".\\mvnw.cmd test \"-Dtest=$ZED_CUSTOM_java_class_name\"",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "reveal": "always",
+    "tags": ["java-test-class"]
+  },
+  {
+    "label": "Tests: $ZED_CUSTOM_java_class_name.$ZED_CUSTOM_java_method_name",
+    "command": ".\\mvnw.cmd test \"-Dtest=$ZED_CUSTOM_java_class_name#$ZED_CUSTOM_java_method_name\"",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "reveal": "always",
+    "tags": ["java-test-method"]
+  }
+]

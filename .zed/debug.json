@@ -1,0 +1,9 @@
+[
+  {
+    "label": "Spring Boot: debug",
+    "adapter": "Java",
+    "request": "launch",
+    "mainClass": "com.lucas.rodrigues.cunha.transaction_api.TransactionApiApplication",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]
